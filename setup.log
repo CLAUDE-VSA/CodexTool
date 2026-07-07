@@ -1,0 +1,665 @@
+========================================== 
+Setup started: Tue 06/30/2026 15:50:00.43 
+========================================== 
+[15:50:00.57] Creating virtual environment... 
+Unable to copy 'C:\\Program Files\\Python313\\Lib\\venv\\scripts\\nt\\venvlauncher.exe' to 'C:\\Users\\lejonan\\Codex_labelling_minimal\\.venv\\Scripts\\python.exe'
+[15:50:56.28] Activating virtual environment... 
+[15:50:57.10] Installing dependencies... 
+Collecting streamlit==1.55.0 (from -r requirements.txt (line 4))
+  Using cached streamlit-1.55.0-py3-none-any.whl.metadata (9.8 kB)
+Collecting pandas==2.3.3 (from -r requirements.txt (line 5))
+  Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting plotly==6.8.0 (from -r requirements.txt (line 6))
+  Using cached plotly-6.8.0-py3-none-any.whl.metadata (9.0 kB)
+Collecting nltk==3.9.4 (from -r requirements.txt (line 7))
+  Using cached nltk-3.9.4-py3-none-any.whl.metadata (3.2 kB)
+Collecting requests==2.34.2 (from -r requirements.txt (line 8))
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting altair!=5.4.0,!=5.4.1,<7,>=4.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached altair-6.2.2-py3-none-any.whl.metadata (11 kB)
+Collecting blinker<2,>=1.5.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting cachetools<8,>=5.5 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached cachetools-7.1.4-py3-none-any.whl.metadata (5.5 kB)
+Collecting click<9,>=7.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached click-8.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached gitpython-3.1.50-py3-none-any.whl.metadata (14 kB)
+Collecting numpy<3,>=1.23 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached numpy-2.5.0-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting packaging>=20 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow<13,>=7.1.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached pillow-12.2.0-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Collecting pydeck<1,>=0.8.0b4 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached pydeck-0.9.2-py2.py3-none-any.whl.metadata (4.2 kB)
+Collecting protobuf<7,>=3.20 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached protobuf-6.33.6-cp310-abi3-win_amd64.whl.metadata (593 bytes)
+Collecting pyarrow>=7.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached pyarrow-24.0.0-cp313-cp313-win_amd64.whl.metadata (3.0 kB)
+Collecting tenacity<10,>=8.1.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached tenacity-9.1.4-py3-none-any.whl.metadata (1.2 kB)
+Collecting toml<2,>=0.10.1 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached toml-0.10.2-py2.py3-none-any.whl.metadata (7.1 kB)
+Collecting tornado!=6.5.0,<7,>=6.0.3 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached tornado-6.5.7-cp39-abi3-win_amd64.whl.metadata (2.9 kB)
+Collecting typing-extensions<5,>=4.10.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting watchdog<7,>=2.1.5 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached watchdog-6.0.0-py3-none-win_amd64.whl.metadata (44 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.3.3->-r requirements.txt (line 5))
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas==2.3.3->-r requirements.txt (line 5))
+  Using cached pytz-2026.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.3.3->-r requirements.txt (line 5))
+  Using cached tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting charset_normalizer<4,>=2 (from requests==2.34.2->-r requirements.txt (line 8))
+  Using cached charset_normalizer-3.4.7-cp313-cp313-win_amd64.whl.metadata (41 kB)
+Collecting idna<4,>=2.5 (from requests==2.34.2->-r requirements.txt (line 8))
+  Using cached idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+Collecting urllib3<3,>=1.26 (from requests==2.34.2->-r requirements.txt (line 8))
+  Using cached urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests==2.34.2->-r requirements.txt (line 8))
+  Using cached certifi-2026.6.17-py3-none-any.whl.metadata (2.5 kB)
+Collecting narwhals>=1.15.1 (from plotly==6.8.0->-r requirements.txt (line 6))
+  Using cached narwhals-2.22.1-py3-none-any.whl.metadata (15 kB)
+Collecting joblib (from nltk==3.9.4->-r requirements.txt (line 7))
+  Using cached joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting regex>=2021.8.3 (from nltk==3.9.4->-r requirements.txt (line 7))
+  Downloading regex-2026.6.28-cp313-cp313-win_amd64.whl.metadata (41 kB)
+Collecting tqdm (from nltk==3.9.4->-r requirements.txt (line 7))
+  Using cached tqdm-4.68.3-py3-none-any.whl.metadata (57 kB)
+Collecting jinja2 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting jsonschema>=3.0 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting colorama (from click<9,>=7.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting gitdb<5,>=4.0.1 (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting attrs>=22.2.0 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Downloading rpds_py-2026.6.3-cp313-cp313-win_amd64.whl.metadata (4.2 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas==2.3.3->-r requirements.txt (line 5))
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Using cached streamlit-1.55.0-py3-none-any.whl (9.1 MB)
+Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl (11.0 MB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached plotly-6.8.0-py3-none-any.whl (9.9 MB)
+Using cached nltk-3.9.4-py3-none-any.whl (1.6 MB)
+Using cached altair-6.2.2-py3-none-any.whl (797 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Using cached cachetools-7.1.4-py3-none-any.whl (16 kB)
+Using cached charset_normalizer-3.4.7-cp313-cp313-win_amd64.whl (158 kB)
+Using cached click-8.4.2-py3-none-any.whl (119 kB)
+Using cached gitpython-3.1.50-py3-none-any.whl (212 kB)
+Using cached gitdb-4.0.12-py3-none-any.whl (62 kB)
+Using cached idna-3.18-py3-none-any.whl (65 kB)
+Using cached numpy-2.5.0-cp313-cp313-win_amd64.whl (12.4 MB)
+Using cached pillow-12.2.0-cp313-cp313-win_amd64.whl (7.1 MB)
+Using cached protobuf-6.33.6-cp310-abi3-win_amd64.whl (437 kB)
+Using cached pydeck-0.9.2-py2.py3-none-any.whl (11.3 MB)
+Using cached smmap-5.0.3-py3-none-any.whl (24 kB)
+Using cached tenacity-9.1.4-py3-none-any.whl (28 kB)
+Using cached toml-0.10.2-py2.py3-none-any.whl (16 kB)
+Using cached tornado-6.5.7-cp39-abi3-win_amd64.whl (451 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Using cached urllib3-2.7.0-py3-none-any.whl (131 kB)
+Using cached watchdog-6.0.0-py3-none-win_amd64.whl (79 kB)
+Using cached certifi-2026.6.17-py3-none-any.whl (133 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Using cached markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Using cached narwhals-2.22.1-py3-none-any.whl (454 kB)
+Using cached packaging-26.2-py3-none-any.whl (100 kB)
+Using cached pyarrow-24.0.0-cp313-cp313-win_amd64.whl (27.3 MB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached pytz-2026.2-py2.py3-none-any.whl (510 kB)
+Using cached referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading regex-2026.6.28-cp313-cp313-win_amd64.whl (277 kB)
+Downloading rpds_py-2026.6.3-cp313-cp313-win_amd64.whl (219 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached joblib-1.5.3-py3-none-any.whl (309 kB)
+Using cached tqdm-4.68.3-py3-none-any.whl (78 kB)
+Installing collected packages: pytz, watchdog, urllib3, tzdata, typing-extensions, tornado, toml, tenacity, smmap, six, rpds-py, regex, pyarrow, protobuf, pillow, packaging, numpy, narwhals, MarkupSafe, joblib, idna, colorama, charset_normalizer, certifi, cachetools, blinker, attrs, tqdm, requests, referencing, python-dateutil, plotly, jinja2, gitdb, click, pydeck, pandas, nltk, jsonschema-specifications, gitpython, jsonschema, altair, streamlit
+
+[notice] A new release of pip is available: 26.0.1 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ERROR: Operation cancelled by user
+
+^C========================================== 
+Setup started: Tue 06/30/2026 16:07:46.45 
+========================================== 
+[16:07:46.54] Creating virtual environment... 
+Unable to copy 'C:\\Program Files\\Python313\\Lib\\venv\\scripts\\nt\\venvlauncher.exe' to 'C:\\Users\\lejonan\\Codex_labelling_minimal\\.venv\\Scripts\\python.exe'
+[16:08:07.12] Activating virtual environment... 
+[16:08:08.09] Recording environment info... 
+--- Python version --- 
+Python 3.13.13
+--- Pip version --- 
+pip 26.0.1 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+--- Interpreter path --- 
+C:\Users\lejonan\Codex_labelling_minimal\.venv\Scripts\python.exe
+C:\Program Files\Python313\python.exe
+C:\Users\lejonan\AppData\Local\Microsoft\WindowsApps\python.exe
+--- Packages before install --- 
+attrs==26.1.0
+blinker==1.9.0
+cachetools==7.1.4
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+gitdb==4.0.12
+idna==3.18
+Jinja2==3.1.6
+joblib==1.5.3
+MarkupSafe==3.0.3
+narwhals==2.22.1
+numpy==2.5.0
+packaging==26.2
+pillow==12.2.0
+plotly==6.8.0
+protobuf==6.33.6
+pyarrow==24.0.0
+python-dateutil==2.9.0.post0
+pytz==2026.2
+referencing==0.37.0
+regex==2026.6.28
+requests==2.34.2
+rpds-py==2026.6.3
+six==1.17.0
+smmap==5.0.3
+tenacity==9.1.4
+toml==0.10.2
+tornado==6.5.7
+tqdm==4.68.3
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+watchdog==6.0.0
+[16:08:16.01] Upgrading pip... 
+Requirement already satisfied: pip in .\.venv\Lib\site-packages (26.0.1)
+Collecting pip
+  Downloading pip-26.1.2-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.1.2-py3-none-any.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 8.3 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.0.1
+    Uninstalling pip-26.0.1:
+      Successfully uninstalled pip-26.0.1
+Successfully installed pip-26.1.2
+[16:08:39.32] Installing dependencies... 
+Using pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+  Link requires a different Python (3.13.13 not in: '<3.5'): https://files.pythonhosted.org/packages/57/3c/3435b11cea87499c4cd35c17420dd9232c3dfc951d6f772ab97698d158c7/streamlit-0.55.2-py2.py3-none-any.whl (from https://pypi.org/simple/streamlit/) (requires-python:<3.5)
+Collecting streamlit==1.55.0 (from -r requirements.txt (line 4))
+  Obtaining dependency information for streamlit==1.55.0 from https://files.pythonhosted.org/packages/dc/e6/412c1e1f200ca8c32ecf10201839183e261ad61ced3ede34a66f6d4be3cf/streamlit-1.55.0-py3-none-any.whl.metadata
+  Using cached streamlit-1.55.0-py3-none-any.whl.metadata (9.8 kB)
+Collecting pandas==2.3.3 (from -r requirements.txt (line 5))
+  Obtaining dependency information for pandas==2.3.3 from https://files.pythonhosted.org/packages/4f/c7/e54682c96a895d0c808453269e0b5928a07a127a15704fedb643e9b0a4c8/pandas-2.3.3-cp313-cp313-win_amd64.whl.metadata
+  Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Requirement already satisfied: plotly==6.8.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 6)) (6.8.0)
+Collecting nltk==3.9.4 (from -r requirements.txt (line 7))
+  Obtaining dependency information for nltk==3.9.4 from https://files.pythonhosted.org/packages/9d/91/04e965f8e717ba0ab4bdca5c112deeab11c9e750d94c4d4602f050295d39/nltk-3.9.4-py3-none-any.whl.metadata
+  Using cached nltk-3.9.4-py3-none-any.whl.metadata (3.2 kB)
+Requirement already satisfied: requests==2.34.2 in .\.venv\Lib\site-packages (from -r requirements.txt (line 8)) (2.34.2)
+Collecting altair!=5.4.0,!=5.4.1,<7,>=4.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for altair!=5.4.0,!=5.4.1,<7,>=4.0 from https://files.pythonhosted.org/packages/e3/99/d6031f4f146298951c46b1bf1cc160c2a63f6e44b3c13a30054add100d5f/altair-6.2.2-py3-none-any.whl.metadata
+  Using cached altair-6.2.2-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: blinker<2,>=1.5.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (1.9.0)
+Requirement already satisfied: cachetools<8,>=5.5 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (7.1.4)
+Requirement already satisfied: click<9,>=7.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (8.4.2)
+Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for gitpython!=3.1.19,<4,>=3.0.7 from https://files.pythonhosted.org/packages/20/7a/1c6e3562dfd8950adbb11ffbc65d21e7c89d01a6e4f137fa981056de25c5/gitpython-3.1.50-py3-none-any.whl.metadata
+  Using cached gitpython-3.1.50-py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: numpy<3,>=1.23 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (2.5.0)
+Requirement already satisfied: packaging>=20 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (26.2)
+Requirement already satisfied: pillow<13,>=7.1.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (12.2.0)
+Collecting pydeck<1,>=0.8.0b4 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for pydeck<1,>=0.8.0b4 from https://files.pythonhosted.org/packages/88/24/b30ee7d723100fd822de1bb4c0adea62f3419884a75a536f35f355d1e7c0/pydeck-0.9.2-py2.py3-none-any.whl.metadata
+  Using cached pydeck-0.9.2-py2.py3-none-any.whl.metadata (4.2 kB)
+Requirement already satisfied: protobuf<7,>=3.20 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.33.6)
+Requirement already satisfied: pyarrow>=7.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (24.0.0)
+Requirement already satisfied: tenacity<10,>=8.1.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (9.1.4)
+Requirement already satisfied: toml<2,>=0.10.1 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (0.10.2)
+Requirement already satisfied: tornado!=6.5.0,<7,>=6.0.3 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.5.7)
+Requirement already satisfied: typing-extensions<5,>=4.10.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (4.15.0)
+Requirement already satisfied: watchdog<7,>=2.1.5 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.0.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2026.2)
+Requirement already satisfied: tzdata>=2022.7 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2026.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (3.18)
+Requirement already satisfied: urllib3<3,>=1.26 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (2026.6.17)
+Requirement already satisfied: narwhals>=1.15.1 in .\.venv\Lib\site-packages (from plotly==6.8.0->-r requirements.txt (line 6)) (2.22.1)
+Requirement already satisfied: joblib in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (1.5.3)
+Requirement already satisfied: regex>=2021.8.3 in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (2026.6.28)
+Requirement already satisfied: tqdm in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (4.68.3)
+Requirement already satisfied: jinja2 in .\.venv\Lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (3.1.6)
+Collecting jsonschema>=3.0 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for jsonschema>=3.0 from https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl.metadata
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Requirement already satisfied: colorama in .\.venv\Lib\site-packages (from click<9,>=7.0->streamlit==1.55.0->-r requirements.txt (line 4)) (0.4.6)
+Requirement already satisfied: gitdb<5,>=4.0.1 in .\.venv\Lib\site-packages (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4)) (4.0.12)
+Requirement already satisfied: smmap<6,>=3.0.1 in .\.venv\Lib\site-packages (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4)) (5.0.3)
+Requirement already satisfied: MarkupSafe>=2.0 in .\.venv\Lib\site-packages (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (3.0.3)
+Requirement already satisfied: attrs>=22.2.0 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (26.1.0)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for jsonschema-specifications>=2023.03.6 from https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Requirement already satisfied: referencing>=0.28.4 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (2026.6.3)
+Requirement already satisfied: six>=1.5 in .\.venv\Lib\site-packages (from python-dateutil>=2.8.2->pandas==2.3.3->-r requirements.txt (line 5)) (1.17.0)
+Using cached streamlit-1.55.0-py3-none-any.whl (9.1 MB)
+Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl (11.0 MB)
+Using cached nltk-3.9.4-py3-none-any.whl (1.6 MB)
+Using cached altair-6.2.2-py3-none-any.whl (797 kB)
+Using cached gitpython-3.1.50-py3-none-any.whl (212 kB)
+Using cached pydeck-0.9.2-py2.py3-none-any.whl (11.3 MB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Installing collected packages: pydeck, pandas, nltk, jsonschema-specifications, gitpython, jsonschema, altair, streamlit
+ERROR: Operation cancelled by user
+
+========================================== 
+Setup started: Tue 06/30/2026 16:23:17.29 
+========================================== 
+[16:23:17.37] Creating virtual environment... 
+Unable to copy 'C:\\Program Files\\Python313\\Lib\\venv\\scripts\\nt\\venvlauncher.exe' to 'C:\\Users\\lejonan\\Codex_labelling_minimal\\.venv\\Scripts\\python.exe'
+[16:23:22.05] Activating virtual environment... 
+[16:23:22.32] Recording environment info... 
+--- Python version --- 
+Python 3.13.13
+--- Pip version --- 
+pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+--- Interpreter path --- 
+C:\Users\lejonan\Codex_labelling_minimal\.venv\Scripts\python.exe
+C:\Program Files\Python313\python.exe
+C:\Users\lejonan\AppData\Local\Microsoft\WindowsApps\python.exe
+--- Packages before install --- 
+attrs==26.1.0
+blinker==1.9.0
+cachetools==7.1.4
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+gitdb==4.0.12
+idna==3.18
+Jinja2==3.1.6
+joblib==1.5.3
+MarkupSafe==3.0.3
+narwhals==2.22.1
+numpy==2.5.0
+packaging==26.2
+pandas==2.3.3
+pillow==12.2.0
+plotly==6.8.0
+protobuf==6.33.6
+pyarrow==24.0.0
+pydeck==0.9.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+referencing==0.37.0
+regex==2026.6.28
+requests==2.34.2
+rpds-py==2026.6.3
+six==1.17.0
+smmap==5.0.3
+tenacity==9.1.4
+toml==0.10.2
+tornado==6.5.7
+tqdm==4.68.3
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+watchdog==6.0.0
+[16:23:25.72] Upgrading pip... 
+Requirement already satisfied: pip in .\.venv\Lib\site-packages (26.1.2)
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/pip/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/pip/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/pip/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/pip/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/pip/
+[16:23:36.12] Installing dependencies... 
+Using pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/streamlit/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/streamlit/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/streamlit/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/streamlit/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno 11001] getaddrinfo failed)")': /simple/streamlit/
+ERROR: Could not find a version that satisfies the requirement streamlit==1.55.0 (from versions: none)
+ERROR: No matching distribution found for streamlit==1.55.0
+[16:23:46.39] ERROR: pip install failed 
+========================================== 
+Setup started: Tue 06/30/2026 16:25:16.77 
+========================================== 
+[16:25:16.84] Creating virtual environment... 
+Unable to copy 'C:\\Program Files\\Python313\\Lib\\venv\\scripts\\nt\\venvlauncher.exe' to 'C:\\Users\\lejonan\\Codex_labelling_minimal\\.venv\\Scripts\\python.exe'
+[16:25:19.97] Activating virtual environment... 
+[16:25:20.14] Recording environment info... 
+--- Python version --- 
+Python 3.13.13
+--- Pip version --- 
+pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+--- Interpreter path --- 
+C:\Users\lejonan\Codex_labelling_minimal\.venv\Scripts\python.exe
+C:\Program Files\Python313\python.exe
+C:\Users\lejonan\AppData\Local\Microsoft\WindowsApps\python.exe
+--- Packages before install --- 
+attrs==26.1.0
+blinker==1.9.0
+cachetools==7.1.4
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+gitdb==4.0.12
+idna==3.18
+Jinja2==3.1.6
+joblib==1.5.3
+MarkupSafe==3.0.3
+narwhals==2.22.1
+numpy==2.5.0
+packaging==26.2
+pandas==2.3.3
+pillow==12.2.0
+plotly==6.8.0
+protobuf==6.33.6
+pyarrow==24.0.0
+pydeck==0.9.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+referencing==0.37.0
+regex==2026.6.28
+requests==2.34.2
+rpds-py==2026.6.3
+six==1.17.0
+smmap==5.0.3
+tenacity==9.1.4
+toml==0.10.2
+tornado==6.5.7
+tqdm==4.68.3
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+watchdog==6.0.0
+[16:25:21.93] Upgrading pip... 
+Requirement already satisfied: pip in .\.venv\Lib\site-packages (26.1.2)
+[16:25:25.32] Installing dependencies... 
+Using pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+  Link requires a different Python (3.13.13 not in: '<3.5'): https://files.pythonhosted.org/packages/57/3c/3435b11cea87499c4cd35c17420dd9232c3dfc951d6f772ab97698d158c7/streamlit-0.55.2-py2.py3-none-any.whl (from https://pypi.org/simple/streamlit/) (requires-python:<3.5)
+Collecting streamlit==1.55.0 (from -r requirements.txt (line 4))
+  Obtaining dependency information for streamlit==1.55.0 from https://files.pythonhosted.org/packages/dc/e6/412c1e1f200ca8c32ecf10201839183e261ad61ced3ede34a66f6d4be3cf/streamlit-1.55.0-py3-none-any.whl.metadata
+  Using cached streamlit-1.55.0-py3-none-any.whl.metadata (9.8 kB)
+Requirement already satisfied: pandas==2.3.3 in .\.venv\Lib\site-packages (from -r requirements.txt (line 5)) (2.3.3)
+Requirement already satisfied: plotly==6.8.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 6)) (6.8.0)
+Collecting nltk==3.9.4 (from -r requirements.txt (line 7))
+  Obtaining dependency information for nltk==3.9.4 from https://files.pythonhosted.org/packages/9d/91/04e965f8e717ba0ab4bdca5c112deeab11c9e750d94c4d4602f050295d39/nltk-3.9.4-py3-none-any.whl.metadata
+  Using cached nltk-3.9.4-py3-none-any.whl.metadata (3.2 kB)
+Requirement already satisfied: requests==2.34.2 in .\.venv\Lib\site-packages (from -r requirements.txt (line 8)) (2.34.2)
+Collecting altair!=5.4.0,!=5.4.1,<7,>=4.0 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for altair!=5.4.0,!=5.4.1,<7,>=4.0 from https://files.pythonhosted.org/packages/e3/99/d6031f4f146298951c46b1bf1cc160c2a63f6e44b3c13a30054add100d5f/altair-6.2.2-py3-none-any.whl.metadata
+  Using cached altair-6.2.2-py3-none-any.whl.metadata (11 kB)
+Requirement already satisfied: blinker<2,>=1.5.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (1.9.0)
+Requirement already satisfied: cachetools<8,>=5.5 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (7.1.4)
+Requirement already satisfied: click<9,>=7.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (8.4.2)
+Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for gitpython!=3.1.19,<4,>=3.0.7 from https://files.pythonhosted.org/packages/20/7a/1c6e3562dfd8950adbb11ffbc65d21e7c89d01a6e4f137fa981056de25c5/gitpython-3.1.50-py3-none-any.whl.metadata
+  Using cached gitpython-3.1.50-py3-none-any.whl.metadata (14 kB)
+Requirement already satisfied: numpy<3,>=1.23 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (2.5.0)
+Requirement already satisfied: packaging>=20 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (26.2)
+Requirement already satisfied: pillow<13,>=7.1.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (12.2.0)
+Requirement already satisfied: pydeck<1,>=0.8.0b4 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (0.9.2)
+Requirement already satisfied: protobuf<7,>=3.20 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.33.6)
+Requirement already satisfied: pyarrow>=7.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (24.0.0)
+Requirement already satisfied: tenacity<10,>=8.1.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (9.1.4)
+Requirement already satisfied: toml<2,>=0.10.1 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (0.10.2)
+Requirement already satisfied: tornado!=6.5.0,<7,>=6.0.3 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.5.7)
+Requirement already satisfied: typing-extensions<5,>=4.10.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (4.15.0)
+Requirement already satisfied: watchdog<7,>=2.1.5 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.0.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2026.2)
+Requirement already satisfied: tzdata>=2022.7 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2026.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (3.18)
+Requirement already satisfied: urllib3<3,>=1.26 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (2026.6.17)
+Requirement already satisfied: narwhals>=1.15.1 in .\.venv\Lib\site-packages (from plotly==6.8.0->-r requirements.txt (line 6)) (2.22.1)
+Requirement already satisfied: joblib in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (1.5.3)
+Requirement already satisfied: regex>=2021.8.3 in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (2026.6.28)
+Requirement already satisfied: tqdm in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (4.68.3)
+Requirement already satisfied: jinja2 in .\.venv\Lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (3.1.6)
+Collecting jsonschema>=3.0 (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for jsonschema>=3.0 from https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl.metadata
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Requirement already satisfied: colorama in .\.venv\Lib\site-packages (from click<9,>=7.0->streamlit==1.55.0->-r requirements.txt (line 4)) (0.4.6)
+Requirement already satisfied: gitdb<5,>=4.0.1 in .\.venv\Lib\site-packages (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4)) (4.0.12)
+Requirement already satisfied: smmap<6,>=3.0.1 in .\.venv\Lib\site-packages (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4)) (5.0.3)
+Requirement already satisfied: MarkupSafe>=2.0 in .\.venv\Lib\site-packages (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (3.0.3)
+Requirement already satisfied: attrs>=22.2.0 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (26.1.0)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4))
+  Obtaining dependency information for jsonschema-specifications>=2023.03.6 from https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Requirement already satisfied: referencing>=0.28.4 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (2026.6.3)
+Requirement already satisfied: six>=1.5 in .\.venv\Lib\site-packages (from python-dateutil>=2.8.2->pandas==2.3.3->-r requirements.txt (line 5)) (1.17.0)
+Using cached streamlit-1.55.0-py3-none-any.whl (9.1 MB)
+Using cached nltk-3.9.4-py3-none-any.whl (1.6 MB)
+Using cached altair-6.2.2-py3-none-any.whl (797 kB)
+Using cached gitpython-3.1.50-py3-none-any.whl (212 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Installing collected packages: nltk, jsonschema-specifications, gitpython, jsonschema, altair, streamlit
+
+Successfully installed altair-6.2.2 gitpython-3.1.50 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 nltk-3.9.4 streamlit-1.55.0
+--- Packages after install --- 
+altair==6.2.2
+attrs==26.1.0
+blinker==1.9.0
+cachetools==7.1.4
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+gitdb==4.0.12
+GitPython==3.1.50
+idna==3.18
+Jinja2==3.1.6
+joblib==1.5.3
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+MarkupSafe==3.0.3
+narwhals==2.22.1
+nltk==3.9.4
+numpy==2.5.0
+packaging==26.2
+pandas==2.3.3
+pillow==12.2.0
+plotly==6.8.0
+protobuf==6.33.6
+pyarrow==24.0.0
+pydeck==0.9.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+referencing==0.37.0
+regex==2026.6.28
+requests==2.34.2
+rpds-py==2026.6.3
+six==1.17.0
+smmap==5.0.3
+streamlit==1.55.0
+tenacity==9.1.4
+toml==0.10.2
+tornado==6.5.7
+tqdm==4.68.3
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+watchdog==6.0.0
+[16:26:22.09] Setup completed successfully. 
+========================================== 
+Setup started: Tue 06/30/2026 16:46:14.71 
+========================================== 
+[16:46:14.76] Creating virtual environment... 
+[16:46:19.96] Activating virtual environment... 
+[16:46:20.15] Recording environment info... 
+--- Python version --- 
+Python 3.13.13
+--- Pip version --- 
+pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+--- Interpreter path --- 
+C:\Users\lejonan\Codex_labelling_minimal\.venv\Scripts\python.exe
+C:\Program Files\Python313\python.exe
+C:\Users\lejonan\AppData\Local\Microsoft\WindowsApps\python.exe
+--- Packages before install --- 
+altair==6.2.2
+attrs==26.1.0
+blinker==1.9.0
+cachetools==7.1.4
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+gitdb==4.0.12
+GitPython==3.1.50
+idna==3.18
+Jinja2==3.1.6
+joblib==1.5.3
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+MarkupSafe==3.0.3
+narwhals==2.22.1
+nltk==3.9.4
+numpy==2.5.0
+packaging==26.2
+pandas==2.3.3
+pillow==12.2.0
+plotly==6.8.0
+protobuf==6.33.6
+pyarrow==24.0.0
+pydeck==0.9.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+referencing==0.37.0
+regex==2026.6.28
+requests==2.34.2
+rpds-py==2026.6.3
+six==1.17.0
+smmap==5.0.3
+streamlit==1.55.0
+tenacity==9.1.4
+toml==0.10.2
+tornado==6.5.7
+tqdm==4.68.3
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+watchdog==6.0.0
+[16:46:22.74] Upgrading pip... 
+Requirement already satisfied: pip in .\.venv\Lib\site-packages (26.1.2)
+[16:46:25.09] Installing dependencies... 
+Using pip 26.1.2 from C:\Users\lejonan\Codex_labelling_minimal\.venv\Lib\site-packages\pip (python 3.13)
+Requirement already satisfied: streamlit==1.55.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 4)) (1.55.0)
+Requirement already satisfied: pandas==2.3.3 in .\.venv\Lib\site-packages (from -r requirements.txt (line 5)) (2.3.3)
+Requirement already satisfied: plotly==6.8.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 6)) (6.8.0)
+Requirement already satisfied: nltk==3.9.4 in .\.venv\Lib\site-packages (from -r requirements.txt (line 7)) (3.9.4)
+Requirement already satisfied: requests==2.34.2 in .\.venv\Lib\site-packages (from -r requirements.txt (line 8)) (2.34.2)
+Requirement already satisfied: altair!=5.4.0,!=5.4.1,<7,>=4.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.2.2)
+Requirement already satisfied: blinker<2,>=1.5.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (1.9.0)
+Requirement already satisfied: cachetools<8,>=5.5 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (7.1.4)
+Requirement already satisfied: click<9,>=7.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (8.4.2)
+Requirement already satisfied: gitpython!=3.1.19,<4,>=3.0.7 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (3.1.50)
+Requirement already satisfied: numpy<3,>=1.23 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (2.5.0)
+Requirement already satisfied: packaging>=20 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (26.2)
+Requirement already satisfied: pillow<13,>=7.1.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (12.2.0)
+Requirement already satisfied: pydeck<1,>=0.8.0b4 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (0.9.2)
+Requirement already satisfied: protobuf<7,>=3.20 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.33.6)
+Requirement already satisfied: pyarrow>=7.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (24.0.0)
+Requirement already satisfied: tenacity<10,>=8.1.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (9.1.4)
+Requirement already satisfied: toml<2,>=0.10.1 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (0.10.2)
+Requirement already satisfied: tornado!=6.5.0,<7,>=6.0.3 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.5.7)
+Requirement already satisfied: typing-extensions<5,>=4.10.0 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (4.15.0)
+Requirement already satisfied: watchdog<7,>=2.1.5 in .\.venv\Lib\site-packages (from streamlit==1.55.0->-r requirements.txt (line 4)) (6.0.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2026.2)
+Requirement already satisfied: tzdata>=2022.7 in .\.venv\Lib\site-packages (from pandas==2.3.3->-r requirements.txt (line 5)) (2026.2)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (3.18)
+Requirement already satisfied: urllib3<3,>=1.26 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in .\.venv\Lib\site-packages (from requests==2.34.2->-r requirements.txt (line 8)) (2026.6.17)
+Requirement already satisfied: narwhals>=1.15.1 in .\.venv\Lib\site-packages (from plotly==6.8.0->-r requirements.txt (line 6)) (2.22.1)
+Requirement already satisfied: joblib in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (1.5.3)
+Requirement already satisfied: regex>=2021.8.3 in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (2026.6.28)
+Requirement already satisfied: tqdm in .\.venv\Lib\site-packages (from nltk==3.9.4->-r requirements.txt (line 7)) (4.68.3)
+Requirement already satisfied: jinja2 in .\.venv\Lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (3.1.6)
+Requirement already satisfied: jsonschema>=3.0 in .\.venv\Lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (4.26.0)
+Requirement already satisfied: colorama in .\.venv\Lib\site-packages (from click<9,>=7.0->streamlit==1.55.0->-r requirements.txt (line 4)) (0.4.6)
+Requirement already satisfied: gitdb<5,>=4.0.1 in .\.venv\Lib\site-packages (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4)) (4.0.12)
+Requirement already satisfied: smmap<6,>=3.0.1 in .\.venv\Lib\site-packages (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.55.0->-r requirements.txt (line 4)) (5.0.3)
+Requirement already satisfied: MarkupSafe>=2.0 in .\.venv\Lib\site-packages (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (3.0.3)
+Requirement already satisfied: attrs>=22.2.0 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (26.1.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in .\.venv\Lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=4.0->streamlit==1.55.0->-r requirements.txt (line 4)) (2026.6.3)
+Requirement already satisfied: six>=1.5 in .\.venv\Lib\site-packages (from python-dateutil>=2.8.2->pandas==2.3.3->-r requirements.txt (line 5)) (1.17.0)
+--- Packages after install --- 
+altair==6.2.2
+attrs==26.1.0
+blinker==1.9.0
+cachetools==7.1.4
+certifi==2026.6.17
+charset-normalizer==3.4.7
+click==8.4.2
+colorama==0.4.6
+gitdb==4.0.12
+GitPython==3.1.50
+idna==3.18
+Jinja2==3.1.6
+joblib==1.5.3
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+MarkupSafe==3.0.3
+narwhals==2.22.1
+nltk==3.9.4
+numpy==2.5.0
+packaging==26.2
+pandas==2.3.3
+pillow==12.2.0
+plotly==6.8.0
+protobuf==6.33.6
+pyarrow==24.0.0
+pydeck==0.9.2
+python-dateutil==2.9.0.post0
+pytz==2026.2
+referencing==0.37.0
+regex==2026.6.28
+requests==2.34.2
+rpds-py==2026.6.3
+six==1.17.0
+smmap==5.0.3
+streamlit==1.55.0
+tenacity==9.1.4
+toml==0.10.2
+tornado==6.5.7
+tqdm==4.68.3
+typing_extensions==4.15.0
+tzdata==2026.2
+urllib3==2.7.0
+watchdog==6.0.0
+[16:46:27.83] Setup completed successfully. 

@@ -1,0 +1,8 @@
+# Standalone dependencies voor label_results_viewer.py (Python 3.12).
+# Versies gepind op wat lokaal werkt; installeren met:
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+streamlit==1.55.0
+pandas==2.3.3
+plotly==6.8.0
+nltk==3.9.4
+requests==2.34.2
