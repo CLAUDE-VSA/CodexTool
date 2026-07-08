@@ -16,6 +16,16 @@ import plotly.express as px
 import plotly.graph_objects as go
 import requests
 import streamlit as st
+""""
+
+Het doel van deze app is om de resultaten van gelabelde CSV-bestanden te visualiseren en te analyseren. Het biedt functionaliteit voor het ontdekken van gelabelde bestanden, het laden van gegevens, het filteren en vergelijken van labels, en het weergeven van statistieken en grafieken. Gebruikers kunnen ook handmatig labels toevoegen en de voortgang bijhouden.
+De app maakt gebruik van de python streamlit bibliotheek  om een interactieve interface te genereren.
+"""
+
+
+
+
+
 
 from label_keywords import _MIN_COMPOUND_PREFIX, _STEMMER, _WORD_RE
 
